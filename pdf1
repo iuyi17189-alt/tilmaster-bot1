@@ -1,20 +1,4 @@
 {
-  "nbformat": 4,
-  "nbformat_minor": 0,
-  "metadata": {
-    "colab": {
-      "provenance": [],
-      "authorship_tag": "ABX9TyO0RcEMOebE6GSPjr6vN5gr",
-      "include_colab_link": true
-    },
-    "kernelspec": {
-      "name": "python3",
-      "display_name": "Python 3"
-    },
-    "language_info": {
-      "name": "python"
-    }
-  },
   "cells": [
     {
       "cell_type": "markdown",
@@ -28,13 +12,13 @@
     },
     {
       "cell_type": "code",
-      "execution_count": 1,
+      "execution_count": null,
       "metadata": {
-        "id": "KRdPsaCU8YX0",
         "colab": {
           "base_uri": "https://localhost:8080/"
         },
-        "outputId": "fa05b580-7e19-4af4-e09d-411cd58d915e"
+        "id": "KRdPsaCU8YX0",
+        "outputId": "378999b5-ed5d-4c2f-d44b-b33e38f9ddac"
       },
       "outputs": [
         {
@@ -61,17 +45,54 @@
     },
     {
       "cell_type": "code",
-      "source": [
-        "TOKEN = \"9167587276:AAEGGNfy2tqWR5aa8V8VHFc5WlSpEHkGGro\""
-      ],
+      "execution_count": null,
       "metadata": {
         "id": "dTtiwsmP87LG"
       },
-      "execution_count": 2,
-      "outputs": []
+      "outputs": [],
+      "source": [
+        "TOKEN = \"9167587276:AAEGGNfy2tqWR5aa8V8VHFc5WlSpEHkGGro\""
+      ]
     },
     {
       "cell_type": "code",
+      "execution_count": null,
+      "metadata": {
+        "id": "O1F8MXlj9C_N",
+        "outputId": "52d12d21-8330-490a-a735-5917bd64755e",
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        }
+      },
+      "outputs": [
+        {
+          "metadata": {
+            "tags": null
+          },
+          "name": "stderr",
+          "output_type": "stream",
+          "text": [
+            "/usr/local/lib/python3.13/dist-packages/pydub/utils.py:300: SyntaxWarning: invalid escape sequence '\\('\n",
+            "  m = re.match('([su]([0-9]{1,2})p?) \\(([0-9]{1,2}) bit\\)$', token)\n",
+            "/usr/local/lib/python3.13/dist-packages/pydub/utils.py:301: SyntaxWarning: invalid escape sequence '\\('\n",
+            "  m2 = re.match('([su]([0-9]{1,2})p?)( \\(default\\))?$', token)\n",
+            "/usr/local/lib/python3.13/dist-packages/pydub/utils.py:310: SyntaxWarning: invalid escape sequence '\\('\n",
+            "  elif re.match('(flt)p?( \\(default\\))?$', token):\n",
+            "/usr/local/lib/python3.13/dist-packages/pydub/utils.py:314: SyntaxWarning: invalid escape sequence '\\('\n",
+            "  elif re.match('(dbl)p?( \\(default\\))?$', token):\n"
+          ]
+        },
+        {
+          "metadata": {
+            "tags": null
+          },
+          "name": "stdout",
+          "output_type": "stream",
+          "text": [
+            "Bot ishga tushdi ✅\n"
+          ]
+        }
+      ],
       "source": [
         "import os, re, asyncio, zipfile, nest_asyncio\n",
         "from xml.sax.saxutils import escape\n",
@@ -406,38 +427,23 @@
         "app.add_handler(MessageHandler(filters.TEXT & ~filters.COMMAND, text_h))\n",
         "print(\"Bot ishga tushdi ✅\")\n",
         "app.run_polling()"
-      ],
-      "metadata": {
-        "id": "O1F8MXlj9C_N",
-        "outputId": "d92900c1-aade-44a6-cc5a-c92e42ceb670",
-        "colab": {
-          "base_uri": "https://localhost:8080/"
-        }
-      },
-      "execution_count": null,
-      "outputs": [
-        {
-          "output_type": "stream",
-          "name": "stderr",
-          "text": [
-            "/usr/local/lib/python3.13/dist-packages/pydub/utils.py:300: SyntaxWarning: invalid escape sequence '\\('\n",
-            "  m = re.match('([su]([0-9]{1,2})p?) \\(([0-9]{1,2}) bit\\)$', token)\n",
-            "/usr/local/lib/python3.13/dist-packages/pydub/utils.py:301: SyntaxWarning: invalid escape sequence '\\('\n",
-            "  m2 = re.match('([su]([0-9]{1,2})p?)( \\(default\\))?$', token)\n",
-            "/usr/local/lib/python3.13/dist-packages/pydub/utils.py:310: SyntaxWarning: invalid escape sequence '\\('\n",
-            "  elif re.match('(flt)p?( \\(default\\))?$', token):\n",
-            "/usr/local/lib/python3.13/dist-packages/pydub/utils.py:314: SyntaxWarning: invalid escape sequence '\\('\n",
-            "  elif re.match('(dbl)p?( \\(default\\))?$', token):\n"
-          ]
-        },
-        {
-          "output_type": "stream",
-          "name": "stdout",
-          "text": [
-            "Bot ishga tushdi ✅\n"
-          ]
-        }
       ]
     }
-  ]
+  ],
+  "metadata": {
+    "colab": {
+      "provenance": [],
+      "authorship_tag": "ABX9TyO0RcEMOebE6GSPjr6vN5gr",
+      "include_colab_link": true
+    },
+    "kernelspec": {
+      "display_name": "Python 3",
+      "name": "python3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "nbformat": 4,
+  "nbformat_minor": 0
 }
