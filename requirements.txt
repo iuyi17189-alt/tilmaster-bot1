@@ -1,0 +1,14 @@
+python-telegram-bot==21.6
+deep-translator
+langdetect
+gTTS
+SpeechRecognition
+pydub
+yt-dlp
+mutagen
+PyPDF2
+python-docx
+nest_asyncio
+requests
+edge-tts
+imageio-ffmpeg
